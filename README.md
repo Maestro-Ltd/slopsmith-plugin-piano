@@ -1,5 +1,7 @@
 # Slopsmith Plugin: Piano Highway
 
+> **The official Slopsmith project is no longer maintained.** [feedBack](https://github.com/got-feedBack/feedBack) is its successor — see [feedBack-plugin-piano](https://github.com/got-feedBack/feedBack-plugin-piano) for the actively maintained version of this plugin.
+
 A plugin for [Slopsmith](https://github.com/carochacs/slopsmith) that replaces the guitar highway with a Synthesia-style scrolling piano view, with MIDI keyboard input and a built-in software synthesizer.
 
 ![Piano Highway](screenshot.png)
